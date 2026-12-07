@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Repository rules
 
 The CG Shops plugin for Claude (`cg-shops`, display name "CG Shops", publisher
